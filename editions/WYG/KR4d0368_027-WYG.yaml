@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0368/WYG/v1/juan/27
+seq: 27
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0368_WYG_027-1a, image: WYG1185/WYG1185-0134a.png}
+body:
+  text: 本堂集巻二十七宋陳著撰原闕本堂集巻二十七
+  hash: sha256:7bca08d89a5a1e1e1768406fcb733cf4a72384e85a86ef51b33e761658d6cbc1
+metadata:
+  title: 本堂集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:06:20.737862'
+  juan_title: 卷二十七原闕
+  source:
+    repository: kanripo
+    path: KR4d0368/KR4d0368_027.txt
+hash: sha256:67b0fca502b86de6babd8b9ee2ef3c0a50eec3dcae53427703d4c71888fb479d

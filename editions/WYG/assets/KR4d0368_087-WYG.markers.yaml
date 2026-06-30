@@ -1,0 +1,30 @@
+canonical_identifier: bkk:krp/KR4d0368/WYG/v1/markers/87
+seq: 87
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4d0368_WYG_087-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4d0368_WYG_087-1a01}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4d0368_WYG_087-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4d0368_WYG_087-1a02}
+  - {type: indent, offset: 0, content: 　, id: KR4d0368_WYG_087-bkkind1}
+  - {type: 'kr:newline', offset: 7, content: '
+
+      ', id: KR4d0368_WYG_087-bkkkrnewl2}
+  - {type: line-break, offset: 7, content: '', id: KR4d0368_WYG_087-1a03}
+  - {type: indent, offset: 7, content: 　　　　　　　　　　　　　, id: KR4d0368_WYG_087-bkkind2}
+  - {type: indent, offset: 8, content: 　, id: KR4d0368_WYG_087-bkkind3}
+  - {type: indent, offset: 10, content: 　, id: KR4d0368_WYG_087-bkkind4}
+  - {type: 'kr:newline', offset: 11, content: '
+
+      ', id: KR4d0368_WYG_087-bkkkrnewl3}
+  - {type: line-break, offset: 11, content: '', id: KR4d0368_WYG_087-1a04}
+  - {type: 'kr:newline', offset: 13, content: '
+
+      ', id: KR4d0368_WYG_087-bkkkrnewl4}
+  back: []
+hash: sha256:fdbbb2f9b2caa1788adfdb1f3d21c92e41e0a76d9c3f9f773460282bc6bdbd8e

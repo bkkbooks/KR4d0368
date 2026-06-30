@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0368/WYG/v1/juan/76
+seq: 76
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0368_WYG_076-1a, image: WYG1185/WYG1185-0392c.png}
+body:
+  text: 本堂集巻七十六宋陳著撰原闕
+  hash: sha256:109c3a1e784c89e1cf875e02d072b816147d8c5f89a560a5cf007d2ceaae0c2b
+metadata:
+  title: 本堂集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:06:20.737862'
+  juan_title: 卷七十六原闕
+  source:
+    repository: kanripo
+    path: KR4d0368/KR4d0368_076.txt
+hash: sha256:765e5fbedb159c89af7f05cf0f11c778315c1ad62c1a475a922db1d5ea73f66e

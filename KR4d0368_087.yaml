@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0368/krp/v1/juan/87
+seq: 87
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0368_WYG_087-1a, image: WYG1185/WYG1185-0472c.png}
+body:
+  text: 本堂集卷八十七宋陳著撰原闕
+  hash: sha256:3fde2cec879dff374cd932cff12ab749d9d8e4fd75cc28b8b1e5f6ccbd34d148
+metadata:
+  title: 本堂集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:06:20.737862'
+  juan_title: 卷八十七原闕
+  source:
+    repository: kanripo
+    path: KR4d0368/KR4d0368_087.txt
+hash: sha256:c4b3120e5031f2b43e40796911f3dc24f2622422e18359c444c7cd548d8984ee
