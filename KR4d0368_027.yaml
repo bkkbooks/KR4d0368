@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4d0368_WYG_027-1a, image: WYG1185/WYG1185-0134a.png}
 body:
-  text: 本堂集卷二十七宋陳著撰原闕本堂集卷二十七
-  hash: sha256:c0e9a2f9eee417939f8ff49fbd5de6ab7ac2584fc94b8850eb4fb1ca9bf18398
+  text: 本堂集巻二十七宋陳著撰原闕本堂集巻二十七
+  hash: sha256:7bca08d89a5a1e1e1768406fcb733cf4a72384e85a86ef51b33e761658d6cbc1
 metadata:
   title: 本堂集
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4d0368/KR4d0368_027.txt
-hash: sha256:c3aa9970ba5aa6197295f725db89a04c1e29c66b80bf8cd078757216472906e7
+hash: sha256:8626d5c43ebb623fdbe99eff899eb67e67e5c76dcc9f4017ad2c3c6f157f056d
