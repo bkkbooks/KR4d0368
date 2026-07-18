@@ -32,6 +32,7 @@ markers:
   - {type: line-break, offset: 12, content: '', id: KR4d0368_WYG_066-1a05}
   - {type: indent, offset: 12, content: 　　, id: KR4d0368_krp_066-bkkind6}
   - {type: punctuation, offset: 16, content: (, id: KR4d0368_krp_066-bkkpn1}
+  - {type: voice, offset: 16, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 18, content: /, id: KR4d0368_krp_066-bkkpn2}
   - {type: punctuation, offset: 18, content: ), id: KR4d0368_krp_066-bkkpn3}
   - {type: substitution, offset: 24, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
@@ -193,6 +194,7 @@ markers:
   - {type: line-break, offset: 615, content: '', id: KR4d0368_WYG_066-3a03}
   - {type: indent, offset: 615, content: 　　, id: KR4d0368_krp_066-bkkind7}
   - {type: punctuation, offset: 619, content: (, id: KR4d0368_krp_066-bkkpn4}
+  - {type: voice, offset: 619, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 620, content: /, id: KR4d0368_krp_066-bkkpn5}
   - {type: punctuation, offset: 620, content: ), id: KR4d0368_krp_066-bkkpn6}
   - {type: substitution, offset: 627, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
@@ -452,6 +454,7 @@ markers:
       ', id: KR4d0368_krp_066-bkkkrnewl92}
   - {type: line-break, offset: 1595, content: '', id: KR4d0368_WYG_066-6a03}
   - {type: punctuation, offset: 1596, content: (, id: KR4d0368_krp_066-bkkpn7}
+  - {type: voice, offset: 1596, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1597, content: /, id: KR4d0368_krp_066-bkkpn8}
   - {type: punctuation, offset: 1597, content: ), id: KR4d0368_krp_066-bkkpn9}
   - {type: indent, offset: 1597, content: 　　, id: KR4d0368_krp_066-bkkind9}
@@ -465,6 +468,7 @@ markers:
   - {type: line-break, offset: 1632, content: '', id: KR4d0368_WYG_066-6a05}
   - {type: indent, offset: 1632, content: 　　, id: KR4d0368_krp_066-bkkind10}
   - {type: punctuation, offset: 1636, content: (, id: KR4d0368_krp_066-bkkpn10}
+  - {type: voice, offset: 1636, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 1637, content: /, id: KR4d0368_krp_066-bkkpn11}
   - {type: punctuation, offset: 1637, content: ), id: KR4d0368_krp_066-bkkpn12}
   - {type: substitution, offset: 1641, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
@@ -563,6 +567,7 @@ markers:
   - {type: line-break, offset: 1998, content: '', id: KR4d0368_WYG_066-7a07}
   - {type: indent, offset: 1998, content: 　　, id: KR4d0368_krp_066-bkkind11}
   - {type: punctuation, offset: 2002, content: (, id: KR4d0368_krp_066-bkkpn13}
+  - {type: voice, offset: 2002, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 2004, content: /, id: KR4d0368_krp_066-bkkpn14}
   - {type: punctuation, offset: 2004, content: ), id: KR4d0368_krp_066-bkkpn15}
   - {type: substitution, offset: 2010, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
@@ -1007,6 +1012,7 @@ markers:
   - {type: line-break, offset: 3678, content: '', id: KR4d0368_WYG_066-12b04}
   - {type: indent, offset: 3678, content: 　　, id: KR4d0368_krp_066-bkkind15}
   - {type: punctuation, offset: 3686, content: (, id: KR4d0368_krp_066-bkkpn16}
+  - {type: voice, offset: 3686, length: 2, name: note, id: n6}
   - {type: punctuation, offset: 3688, content: /, id: KR4d0368_krp_066-bkkpn17}
   - {type: punctuation, offset: 3688, content: ), id: KR4d0368_krp_066-bkkpn18}
   - {type: 'kr:newline', offset: 3688, content: '
@@ -1206,4 +1212,4 @@ markers:
 
       ', id: KR4d0368_krp_066-bkkkrnewl251}
   back: []
-hash: sha256:a9c756ebffb373e76960b2ee5913dcd50e909e2eff3c6313d394997f7ae71e43
+hash: sha256:014c1a8920357b196e320336f3dca81f458ac95865b32de22e18febad5940c97

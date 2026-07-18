@@ -961,6 +961,7 @@ markers:
   - {type: substitution, offset: 3292, original: 煇, replacement: 輝, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17449}}
   - {type: substitution, offset: 3295, original: 燿, replacement: 耀, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17821}}
   - {type: punctuation, offset: 3311, content: (, id: KR4d0368_krp_094-bkkpn1}
+  - {type: voice, offset: 3311, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 3312, content: /, id: KR4d0368_krp_094-bkkpn2}
   - {type: punctuation, offset: 3312, content: ), id: KR4d0368_krp_094-bkkpn3}
   - {type: 'kr:newline', offset: 3312, content: '
@@ -969,6 +970,7 @@ markers:
   - {type: line-break, offset: 3312, content: '', id: KR4d0368_WYG_094-11b05}
   - {type: indent, offset: 3312, content: 　　, id: KR4d0368_krp_094-bkkind140}
   - {type: punctuation, offset: 3316, content: (, id: KR4d0368_krp_094-bkkpn4}
+  - {type: voice, offset: 3316, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 3317, content: /, id: KR4d0368_krp_094-bkkpn5}
   - {type: punctuation, offset: 3317, content: ), id: KR4d0368_krp_094-bkkpn6}
   - {type: 'kr:newline', offset: 3317, content: '
@@ -977,6 +979,7 @@ markers:
   - {type: line-break, offset: 3317, content: '', id: KR4d0368_WYG_094-11b06}
   - {type: indent, offset: 3317, content: 　　, id: KR4d0368_krp_094-bkkind141}
   - {type: punctuation, offset: 3321, content: (, id: KR4d0368_krp_094-bkkpn7}
+  - {type: voice, offset: 3321, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 3322, content: /, id: KR4d0368_krp_094-bkkpn8}
   - {type: punctuation, offset: 3322, content: ), id: KR4d0368_krp_094-bkkpn9}
   - {type: 'kr:newline', offset: 3322, content: '
@@ -994,4 +997,4 @@ markers:
 
       ', id: KR4d0368_krp_094-bkkkrnewl197}
   back: []
-hash: sha256:cb34a75fac96d46cdb84ab9497fbb0c98252d12cf3ae764d2858ae68a90c2d7d
+hash: sha256:08ef4a11af0ce646ea1df43271f2d3e4999e5a449c5ee76f3250ca5babf38df3

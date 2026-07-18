@@ -206,6 +206,7 @@ markers:
   - {type: line-break, offset: 641, content: '', id: KR4d0368_WYG_042-3b01}
   - {type: indent, offset: 641, content: 　　, id: KR4d0368_WYG_042-bkkind18}
   - {type: punctuation, offset: 651, content: (, id: KR4d0368_WYG_042-bkkpn1}
+  - {type: voice, offset: 651, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 652, content: /, id: KR4d0368_WYG_042-bkkpn2}
   - {type: punctuation, offset: 652, content: ), id: KR4d0368_WYG_042-bkkpn3}
   - {type: 'kr:newline', offset: 654, content: '
@@ -230,6 +231,7 @@ markers:
       ', id: KR4d0368_WYG_042-bkkkrnewl50}
   - {type: line-break, offset: 737, content: '', id: KR4d0368_WYG_042-3b06}
   - {type: punctuation, offset: 750, content: (, id: KR4d0368_WYG_042-bkkpn4}
+  - {type: voice, offset: 750, length: 8, name: note, id: n2}
   - {type: punctuation, offset: 754, content: /, id: KR4d0368_WYG_042-bkkpn5}
   - {type: punctuation, offset: 758, content: ), id: KR4d0368_WYG_042-bkkpn6}
   - {type: 'kr:newline', offset: 758, content: '
@@ -272,9 +274,11 @@ markers:
       ', id: KR4d0368_WYG_042-bkkkrnewl59}
   - {type: line-break, offset: 862, content: '', id: KR4d0368_WYG_042-4a06}
   - {type: punctuation, offset: 867, content: (, id: KR4d0368_WYG_042-bkkpn7}
+  - {type: voice, offset: 867, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 869, content: /, id: KR4d0368_WYG_042-bkkpn8}
   - {type: punctuation, offset: 870, content: ), id: KR4d0368_WYG_042-bkkpn9}
   - {type: punctuation, offset: 872, content: (, id: KR4d0368_WYG_042-bkkpn10}
+  - {type: voice, offset: 872, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 874, content: /, id: KR4d0368_WYG_042-bkkpn11}
   - {type: punctuation, offset: 875, content: ), id: KR4d0368_WYG_042-bkkpn12}
   - {type: 'kr:newline', offset: 885, content: '
@@ -809,4 +813,4 @@ markers:
 
       ', id: KR4d0368_WYG_042-bkkkrnewl179}
   back: []
-hash: sha256:3c4d6fe4285e6e7697598c370a27e14c644756e458f4da3a719f6a44691e5c18
+hash: sha256:c7136c5079a9eeab55c8da90be3be716432107565ec068f3a4be6f8be22810c4
